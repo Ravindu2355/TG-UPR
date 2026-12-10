@@ -161,11 +161,10 @@ async def get_video_info(session, video_id, token):
         "permalink_url",
         "title",
         "description",
-        "created_time",
-        "updated_time",
-        "length",
-        "is_published",
-        "picture",
+        #"created_time",
+        #"updated_time",
+        #"length",
+        "published",
         "embed_html"
     ])
 
@@ -452,13 +451,13 @@ def format_video_result(res, title, desc, page_id, published, unlisted):
         f"▶️ Watch: {video_url}",
         f"📤 Share: {share_url}",
         "",
-        "🖼 THUMBNAIL",
-        thumbnail,
-        "",
-        "📅 VIDEO DATES",
-        f"Created: {created}",
-        f"Updated: {updated}",
-        "",
+        #"🖼 THUMBNAIL",
+        #thumbnail,
+        #"",
+        #"📅 VIDEO DATES",
+        #f"Created: {created}",
+        #f"Updated: {updated}",
+        #"",
         "💻 EMBED HTML",
         embed_html
     ]
